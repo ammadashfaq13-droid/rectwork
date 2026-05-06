@@ -1,0 +1,113 @@
+.header {
+  text-align: center;
+}
+:root {
+  --brand-primary-color: #8B5E3C;
+  --brand-secondary-color: #D9A066;
+  --brand-accent-color: #5C3A21;
+
+  --bg-main: #F8F5F2;
+  --bg-card: #ffffff;
+
+  --text-primary-color: #333;
+  --text-secondary-color: #666;
+
+  --border-primary-color: #ddd;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --transition: 0.3s ease;
+}
+
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: var(--bg-main);
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: var(--brand-primary-color);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+/* PAGE */
+.page {
+  padding: 20px;
+}
+
+/* CARD SYSTEM */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 15px;
+  width: 250px;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* FORM */
+.form-container {
+  max-width: 400px;
+  margin: auto;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid var(--border-primary-color);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+}
+
+table tbody tr:nth-child(odd) {
+  background: #f2f2f2;
+}
+
+table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+table tbody tr:hover {
+  background: #ddd;
+}
+
+/* FOOTER */
+footer {
+  background: var(--brand-primary-color);
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
